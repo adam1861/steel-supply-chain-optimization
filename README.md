@@ -9,7 +9,9 @@
 
 An academic operations research case study inspired by Maghreb Steel, built with **Python, PuLP/CBC, pandas, Streamlit and Plotly**. It connects industrial routing rules, production planning, model validation and explainable decisions in one reproducible workflow.
 
-<!-- DEMO_LINK -->
+**[Open the live dashboard →](https://steelplan-adam1861.onrender.com)** · [Model documentation](docs/METHODOLOGY.md) · [Original report (French)](Rapport.pdf)
+
+The free Render service may take a moment to wake after inactivity.
 
 ![SteelPlan dashboard showing capacity utilization and accepted product volumes](docs/dashboard.png)
 

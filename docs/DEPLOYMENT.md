@@ -1,5 +1,9 @@
 # Hosting
 
+Live demo: https://steelplan-adam1861.onrender.com
+
+The production service deploys the `main` branch of this repository.
+
 The app uses Streamlit's persistent Python server and WebSocket sessions. Render is the selected host. Vercel Functions do not provide the server lifecycle this interface expects; moving there would require a different frontend and a suitable optimization backend.
 
 Render configuration:
