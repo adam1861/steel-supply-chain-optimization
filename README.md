@@ -1,6 +1,6 @@
 # SteelPlan — steel production decision support
 
-[![Quality checks](https://github.com/adam1861/Projet-de-Recherche-Op-rationnelle/actions/workflows/ci.yml/badge.svg)](https://github.com/adam1861/Projet-de-Recherche-Op-rationnelle/actions/workflows/ci.yml)
+[![Quality checks](https://github.com/adam1861/steel-supply-chain-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/adam1861/steel-supply-chain-optimization/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Optimization](https://img.shields.io/badge/Optimization-PuLP%20%2F%20CBC-087f70)
 [![License: MIT](https://img.shields.io/badge/Code%20license-MIT-blue.svg)](LICENSE)

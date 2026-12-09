@@ -68,7 +68,7 @@ with st.sidebar:
     st.divider()
     st.markdown("**Python · PuLP · CBC**")
     st.caption("Academic case study inspired by Maghreb Steel. No company affiliation or production deployment is implied.")
-    st.link_button("Explore the source ↗", "https://github.com/adam1861/Projet-de-Recherche-Op-rationnelle")
+    st.link_button("Explore the source ↗", "https://github.com/adam1861/steel-supply-chain-optimization")
 
 st.markdown('<div class="eyebrow">DECISION SCIENCE / STEEL MANUFACTURING</div>', unsafe_allow_html=True)
 st.title("Turn capacity into opportunity.")
@@ -165,6 +165,6 @@ with method_tab:
 - **Interpretation:** a finite time budget may return a feasible incumbent. LP shadow prices describe the continuous relaxation and are not exact marginal values for the integer problem.
 
 The workbook and original French report are included as academic source material. Reported margins are model outputs, not measured business savings.""")
-    st.link_button("Read the model documentation ↗", "https://github.com/adam1861/Projet-de-Recherche-Op-rationnelle/blob/main/docs/METHODOLOGY.md")
+    st.link_button("Read the model documentation ↗", "https://github.com/adam1861/steel-supply-chain-optimization/blob/main/docs/METHODOLOGY.md")
 st.divider()
 st.caption("SteelPlan · A reproducible operations research case study by Adam Lachkar · Built with Python, PuLP/CBC, Streamlit & Plotly")
