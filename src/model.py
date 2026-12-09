@@ -347,6 +347,17 @@ def solve_model(
     problem.solve(solver)
     runtime = time.perf_counter() - start
 
+    # CBC can expose LpStatusOptimal for a time-limited integer incumbent.
+    # Only sol_status distinguishes that case from a proven optimum.
+    if problem.sol_status not in (pulp.LpSolutionOptimal, pulp.LpSolutionIntegerFeasible):
+        raise ValueError(f"No usable solution: {pulp.LpStatus[problem.status]}")
+    status = ("Optimal" if problem.sol_status == pulp.LpSolutionOptimal
+              else "Feasible (optimality not proven)")
+    violations = [name for name, constraint in problem.constraints.items()
+                  if not constraint.valid(1e-4)]
+    if violations or any(not var.valid(1e-4) for var in problem.variables()):
+        raise ValueError("Solver output failed feasibility checks.")
+
     selected = options.copy()
     selected["value"] = [pulp.value(x[i]) or 0.0 for i in options.index]
     decisions = selected[selected["value"] > 1e-6].copy()
@@ -375,7 +386,7 @@ def solve_model(
     }
 
     return SolveResult(
-        status=pulp.LpStatus[problem.status],
+        status=status,
         objective=float(pulp.value(problem.objective) or 0.0),
         runtime_s=runtime,
         decisions=decisions,

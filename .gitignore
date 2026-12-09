@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+outputs/*
+!outputs/summary.csv
+!outputs/base_*.csv
+!outputs/scenario_hrc_plus_10_orders.csv
+!outputs/scenario_lgb_panne_s2_orders.csv
+!outputs/scenario_commande_urgente_orders.csv
